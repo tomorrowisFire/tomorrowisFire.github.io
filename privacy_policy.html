@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OnHand AI — Privacy Policy / 개인정보처리방침</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #222; background: #faf8f5; }
+    h1, h2 { color: #1a1a1a; }
+    h1 { border-bottom: 2px solid #d9b8a6; padding-bottom: 10px; }
+    .meta { color: #666; font-size: 0.92rem; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #e7dfd8; border-radius: 12px; padding: 20px 24px; margin: 20px 0; }
+    hr { border: 0; border-top: 1px solid #e0d6ce; margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <h1>OnHand AI 개인정보처리방침 (Privacy Policy)</h1>
+  <p class="meta">시행일 / Effective Date: 2026-12-13 · 개발자 / Developer: NIJAH · 패키지 / Package: <code>io.github.tomorrowisfire.aiinpocket</code></p>
+
+  <div class="card">
+    <h2>1. 온디바이스(로컬) AI 처리 원칙</h2>
+    <p><strong>OnHand AI</strong>는 텍스트 대화, 문서 요약, 음성 인식·합성, 이미지·영상·음악 생성 등 모든 로컬 AI 추론을 사용자의 기기 내부에서 직접 수행합니다. 사용자의 채팅 내용, 로컬 GGUF 모델, 생성된 미디어 파일은 개발자(NIJAH)의 서버로 전송되거나 수집되지 않습니다.</p>
+
+    <h2>2. 네트워크 통신이 발생하는 경우</h2>
+    <ul>
+      <li><strong>모델 다운로드:</strong> 사용자가 직접 선택한 오픈 모델 가중치를 내려받을 때 공개 저장소(Ollama, Hugging Face 등)에 연결합니다.</li>
+      <li><strong>실험실 LAN 워커 연결(RPC, 기본 OFF):</strong> 사용자가 명시적으로 활성화하고 QR/PIN으로 페어링한 동일 로컬 Wi-Fi 기기 간에만 통신합니다.</li>
+      <li><strong>광고 제공 (Google AdMob / UMP SDK):</strong> 무료 기능 유지를 위해 Google Mobile Ads SDK가 기기 광고 식별자(AAID), 대략적 위치, 광고 상호작용·진단 정보를 처리할 수 있습니다. EEA/UK 등 해당 지역에서는 Google UMP 동의 팝업을 통해 동의 여부를 선택할 수 있습니다.</li>
+    </ul>
+
+    <h2>3. 데이터 보관 및 삭제</h2>
+    <p>대화 내역, 다운로드한 모델, 생성 파일은 기기 내부 저장소에만 보관되며, 앱 내 삭제 기능 또는 Android 설정의 <em>앱 데이터 삭제 / 앱 제거</em>를 통해 언제든 즉시 완전히 삭제할 수 있습니다.</p>
+
+    <h2>4. 아동의 개인정보 보호</h2>
+    <p>본 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 고의로 아동의 개인정보를 수집하지 않습니다.</p>
+
+    <h2>5. 문의</h2>
+    <p>개인정보처리방침 관련 문의는 Google Play 스토어 개발자 연락처(NIJAH)를 통해 접수하실 수 있습니다.</p>
+  </div>
+
+  <hr />
+
+  <div class="card" lang="en">
+    <h2>1. On-Device Local AI Processing</h2>
+    <p><strong>OnHand AI</strong> executes local AI inference—including text chat, speech, and image/video/music generation—directly on your device. Your prompts, conversation history, local GGUF models, and generated media files are never uploaded to NIJAH servers.</p>
+
+    <h2>2. Network Access &amp; Third-Party SDKs</h2>
+    <ul>
+      <li><strong>Model Downloads:</strong> When you initiate a model download, the app connects to public model registries (e.g., Ollama, Hugging Face) solely to fetch model files.</li>
+      <li><strong>Experimental LAN Worker (RPC, OFF by default):</strong> Communicates strictly over your local Wi-Fi network only when explicitly enabled and paired via QR/PIN.</li>
+      <li><strong>Advertising (Google AdMob &amp; UMP SDK):</strong> To support free usage, Google Mobile Ads SDK may collect device advertising identifiers (AAID), approximate location, and ad performance/diagnostics data in accordance with Google's Privacy Policy. Consent controls are provided via Google UMP where required.</li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <p>All chats, models, and generated files remain stored locally on your device. You may delete them at any time in-app or by clearing app data / uninstalling OnHand AI.</p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>OnHand AI is not directed to children under 13 and does not knowingly collect personal information from children.</p>
+
+    <h2>5. Contact</h2>
+    <p>For privacy inquiries, please contact the developer (NIJAH) via the contact email listed on the Google Play Store page.</p>
+  </div>
+</body>
+</html>
