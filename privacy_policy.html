@@ -1,64 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OnHand AI — Privacy Policy / 개인정보처리방침</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #222; background: #faf8f5; }
-    h1, h2 { color: #1a1a1a; }
-    h1 { border-bottom: 2px solid #d9b8a6; padding-bottom: 10px; }
-    .meta { color: #666; font-size: 0.92rem; margin-bottom: 24px; }
-    .card { background: #fff; border: 1px solid #e7dfd8; border-radius: 12px; padding: 20px 24px; margin: 20px 0; }
-    hr { border: 0; border-top: 1px solid #e0d6ce; margin: 36px 0; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OnHand AI 개인정보처리방침 · Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf9f5;--ink:#252522;--sub:#615b54;--line:#d6cdc4;--link:#733f25;--mark:#fae9dc}
+@media(prefers-color-scheme:dark){:root{--paper:#191a19;--ink:#f3f2ed;--sub:#c1beb6;--line:#494541;--link:#efbea8;--mark:#453025}}
+*{box-sizing:border-box}body{margin:auto;padding:32px 24px 64px;max-width:790px;background:var(--paper);color:var(--ink);font:17px/1.75 system-ui,sans-serif;overflow-wrap:anywhere}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.3}h2{font-size:1.18em;margin-top:32px;line-height:1.5}p{margin:10px 0}li{margin:12px 0}ul{padding-inline-start:22px}
+header{color:var(--sub);font-size:14px}a{color:var(--link);text-underline-offset:3px}nav a{display:inline-flex;align-items:center;min-height:48px;margin-inline-end:24px}
+section{border-top:1px solid var(--line);padding-block:16px 36px}
+</style>
 </head>
 <body>
-  <h1>OnHand AI 개인정보처리방침 (Privacy Policy)</h1>
-  <p class="meta">시행일 / Effective Date: 2026-12-13 · 개발자 / Developer: NIJAH · 패키지 / Package: <code>io.github.tomorrowisfire.aiinpocket</code></p>
-
-  <div class="card">
-    <h2>1. 온디바이스(로컬) AI 처리 원칙</h2>
-    <p><strong>OnHand AI</strong>는 텍스트 대화, 문서 요약, 음성 인식·합성, 이미지·영상·음악 생성 등 모든 로컬 AI 추론을 사용자의 기기 내부에서 직접 수행합니다. 사용자의 채팅 내용, 로컬 GGUF 모델, 생성된 미디어 파일은 개발자(NIJAH)의 서버로 전송되거나 수집되지 않습니다.</p>
-
-    <h2>2. 네트워크 통신이 발생하는 경우</h2>
-    <ul>
-      <li><strong>모델 다운로드:</strong> 사용자가 직접 선택한 오픈 모델 가중치를 내려받을 때 공개 저장소(Ollama, Hugging Face 등)에 연결합니다.</li>
-      <li><strong>실험실 LAN 워커 연결(RPC, 기본 OFF):</strong> 사용자가 명시적으로 활성화하고 QR/PIN으로 페어링한 동일 로컬 Wi-Fi 기기 간에만 통신합니다.</li>
-      <li><strong>광고 제공 (Google AdMob / UMP SDK):</strong> 무료 기능 유지를 위해 Google Mobile Ads SDK가 기기 광고 식별자(AAID), 대략적 위치, 광고 상호작용·진단 정보를 처리할 수 있습니다. EEA/UK 등 해당 지역에서는 Google UMP 동의 팝업을 통해 동의 여부를 선택할 수 있습니다.</li>
-    </ul>
-
-    <h2>3. 데이터 보관 및 삭제</h2>
-    <p>대화 내역, 다운로드한 모델, 생성 파일은 기기 내부 저장소에만 보관되며, 앱 내 삭제 기능 또는 Android 설정의 <em>앱 데이터 삭제 / 앱 제거</em>를 통해 언제든 즉시 완전히 삭제할 수 있습니다.</p>
-
-    <h2>4. 아동의 개인정보 보호</h2>
-    <p>본 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 고의로 아동의 개인정보를 수집하지 않습니다.</p>
-
-    <h2>5. 문의</h2>
-    <p>개인정보처리방침 관련 문의는 Google Play 스토어 개발자 연락처(NIJAH)를 통해 접수하실 수 있습니다.</p>
-  </div>
-
-  <hr />
-
-  <div class="card" lang="en">
-    <h2>1. On-Device Local AI Processing</h2>
-    <p><strong>OnHand AI</strong> executes local AI inference—including text chat, speech, and image/video/music generation—directly on your device. Your prompts, conversation history, local GGUF models, and generated media files are never uploaded to NIJAH servers.</p>
-
-    <h2>2. Network Access &amp; Third-Party SDKs</h2>
-    <ul>
-      <li><strong>Model Downloads:</strong> When you initiate a model download, the app connects to public model registries (e.g., Ollama, Hugging Face) solely to fetch model files.</li>
-      <li><strong>Experimental LAN Worker (RPC, OFF by default):</strong> Communicates strictly over your local Wi-Fi network only when explicitly enabled and paired via QR/PIN.</li>
-      <li><strong>Advertising (Google AdMob &amp; UMP SDK):</strong> To support free usage, Google Mobile Ads SDK may collect device advertising identifiers (AAID), approximate location, and ad performance/diagnostics data in accordance with Google's Privacy Policy. Consent controls are provided via Google UMP where required.</li>
-    </ul>
-
-    <h2>3. Data Retention &amp; Deletion</h2>
-    <p>All chats, models, and generated files remain stored locally on your device. You may delete them at any time in-app or by clearing app data / uninstalling OnHand AI.</p>
-
-    <h2>4. Children's Privacy</h2>
-    <p>OnHand AI is not directed to children under 13 and does not knowingly collect personal information from children.</p>
-
-    <h2>5. Contact</h2>
-    <p>For privacy inquiries, please contact the developer (NIJAH) via the contact email listed on the Google Play Store page.</p>
-  </div>
+<header><p>NIJAH · OnHand AI · <code>io.github.tomorrowisfire.aiinpocket</code></p><nav><a href="#ko">한국어</a><a href="#en" lang="en">English</a></nav></header>
+<main>
+<section id="ko">
+<h1>OnHand AI 개인정보처리방침</h1>
+<p>시행일 <time datetime="2026-12-30">2026년 12월 30일</time></p>
+<h2>기기에서 처리하는 정보</h2>
+<p>NIJAH의 OnHand AI는 기본적으로 기기에서 모델을 실행합니다. 로컬 채팅의 입력과 답변, 선택한 문서, 내려받은 모델, 생성한 이미지·영상·음악은 로컬 추론을 위해 개발자 서버로 자동 전송되지 않습니다.</p>
+<p>음성 입력은 마이크를, 기기 연결용 QR 코드 스캔은 카메라를 사용합니다. 사용자가 해당 기능을 실행하고 권한을 허용하면 사용할 수 있습니다. Android 설정에서 권한을 철회할 수 있습니다. 파일을 내보내거나 다른 앱으로 공유할 때는 사용자가 지정한 위치 또는 앱에 사본이 전달됩니다.</p>
+<h2>네트워크 연결과 정보 전달</h2>
+<ul>
+<li><strong>모델 검색·다운로드</strong>를 이용하면 Ollama, Hugging Face 등 저장소와 통신할 수 있습니다. 저장소는 요청한 모델 이름, 검색어와 인터넷 연결에 필요한 IP 주소 등을 받을 수 있습니다.</li>
+<li><strong>광고 및 동의 관리</strong>에는 Google Mobile Ads와 UMP SDK를 사용합니다. 채팅 하단 배너와 보상형 전면 광고 제공, 분석과 부정 사용 방지를 위해 Google은 IP 주소와 이를 이용해 추정한 대략적 위치, 광고·앱 상호작용, 진단 정보와 기기 식별자를 수집하거나 공유할 수 있습니다. 해당 지역에서는 동의 설정을 제공합니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 참조하세요.</li>
+<li><strong>AI 생성 콘텐츠 신고</strong>를 열면 앱 안에서 Google 설문지가 로드됩니다. Google이 웹 요청을 처리하며 사용자가 직접 제출한 설명은 개발자가 안전성 검토와 필터 개선에 사용합니다. 대화 내용이나 생성 파일은 자동 첨부되지 않습니다. 개인정보나 비밀번호를 입력하지 마세요.</li>
+<li><strong>분산 추론</strong>은 기본적으로 꺼져 있습니다. 기기 검색 중에는 기기 이름, 주소, 탐색 코드, 메모리 정보 등이 같은 네트워크에 보일 수 있습니다. 6자리 코드는 기기를 찾는 용도입니다. 신뢰하는 사설망에서 본인이 관리하는 두 기기의 보안 코드가 같을 때만 양쪽에서 연결을 승인하세요. 두 기기 모두 버전 1.0.19 이상이면 서로 인증한 뒤 TLS로 메모리 조회와 텍스트 모델 연산 데이터를 암호화해 보조 기기와 주고받습니다. 보조 기기는 연산 중 데이터에 접근할 수 있습니다. 연결한 기기의 주소와 공개키 확인값은 주 기기에 저장됩니다. 구버전(1.0.18 이하)의 분산 추론은 암호화되지 않으므로 두 기기를 모두 업데이트한 뒤 이용하세요.</li>
+</ul>
+<h2>보관과 삭제</h2>
+<p>대화와 모델은 사용자가 앱에서 삭제하거나 앱 데이터를 지울 때까지 기기에 남을 수 있습니다. 대화 삭제 후에도 라이브러리의 생성 파일은 별도로 관리됩니다. 라이브러리에서 삭제한 파일은 ‘최근 삭제됨’에서 7일 동안 복구할 수 있고 이후 정리 대상이 됩니다. 앱 데이터를 지우거나 앱을 제거해도 외부에 저장한 사본과 이미 전송한 신고는 지워지지 않습니다.</p>
+<p>개발자는 AI 생성 콘텐츠 신고를 처리하는 즉시 신고 내용을 삭제하며, 처리가 끝나지 않아도 접수일로부터 30일 이내에 삭제합니다. 더 일찍 삭제하려면 Google Play의 OnHand AI ‘앱 지원’에 표시된 이메일로 삭제를 요청하세요. 신고 시각과 신고를 찾는 데 필요한 최소한의 정보만 보내 주세요. 비밀번호나 대화 전체는 필요하지 않습니다.</p>
+<p>연결 기기 정보는 분산 추론 설정에서 목록을 지우거나 앱 데이터를 지워 삭제할 수 있습니다. 광고 및 웹 서비스가 자체적으로 처리하는 정보에는 해당 서비스의 보관 정책이 적용됩니다.</p>
+<h2>아동과 문의</h2>
+<p>이 앱은 만 13세 미만 아동을 대상으로 하지 않습니다. 개인정보 관련 문의는 Google Play 스토어의 OnHand AI 앱 지원에 표시된 NIJAH 연락처를 이용하세요.</p>
+</section>
+<section id="en" lang="en">
+<h1>OnHand AI Privacy Policy</h1>
+<p>Effective <time datetime="2026-12-30">30 December 2026</time></p>
+<h2>Processing on your device</h2>
+<p>OnHand AI by NIJAH runs models on your device by default. Local inference does not automatically send your prompts, responses, selected documents, models or generated media to the developer's servers.</p>
+<p>Voice input uses the microphone. Scanning a pairing QR code uses the camera. These features require your permission, which you can withdraw in Android settings. When you export or share a file, the destination you choose receives a copy.</p>
+<h2>Network connections and sharing</h2>
+<ul>
+<li><strong>Model search and downloads</strong> can connect to repositories such as Ollama and Hugging Face. These services may receive the requested model identifier, search terms and your IP address.</li>
+<li><strong>Ads and consent.</strong> We use Google Mobile Ads and UMP. Google may collect and share IP addresses and inferred general location, app and ad interactions, diagnostics and device identifiers to provide chat banner and rewarded interstitial ads, measure performance and prevent fraud. Consent controls are available where applicable. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</li>
+<li><strong>Reports about AI output.</strong> Selecting this option loads Google Forms inside the app. Google handles the web request. The developer reviews the description you choose to submit to improve safety filters. The app does not automatically attach chats or files. Please omit personal information and passwords.</li>
+<li><strong>Distributed inference</strong> is off by default. During discovery, devices on your network may see the device name, network address, discovery code and memory information. The six-digit code only helps locate a device. Use a private network you trust. Approve pairing on both devices only if you control them and the security codes match. When both devices run version 1.0.19 or later, they authenticate each other and use TLS to encrypt memory queries and text model computation data in transit. The helper can access data it processes. The primary device stores the helper’s address and public key fingerprint. Versions up to 1.0.18 used unencrypted distributed inference. Update both devices before using this feature.</li>
+</ul>
+<h2>Retention and deletion</h2>
+<p>Conversations and models can remain on the device until you remove them in the app or clear app data. Deleting a chat does not remove its generated files from the library. Files deleted from the library can be restored for seven days before becoming eligible for cleanup. Clearing app data or uninstalling the app does not erase exported copies or reports already submitted.</p>
+<p>We delete each AI output report as soon as we finish handling it and no later than 30 days after receipt, even if the review is still open. To request earlier deletion, email the address under App support on the OnHand AI Google Play listing. Include the submission time and only the minimum details needed to identify the report. Do not send passwords or full conversations.</p>
+<p>To remove saved helper details, clear the device list in distributed inference settings or clear app data. Advertising and web services apply their own retention policies to data they process independently.</p>
+<h2>Children and contact</h2>
+<p>OnHand AI is not directed to children under 13. For privacy inquiries, contact NIJAH through App support on the OnHand AI Google Play listing.</p>
+</section>
+</main>
 </body>
 </html>
